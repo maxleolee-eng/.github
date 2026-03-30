@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Background -->
+    <color name="bg_dark">#1C1C1E</color>
+
+    <!-- Button colors -->
+    <color name="btn_number">#333333</color>
+    <color name="btn_function">#636366</color>
+    <color name="btn_operator">#FF9F0A</color>
+    <color name="btn_equals">#FF9F0A</color>
+
+    <!-- Text colors -->
+    <color name="text_primary">#FFFFFF</color>
+    <color name="text_secondary">#8E8E93</color>
+    <color name="text_on_operator">#FFFFFF</color>
+    <color name="text_on_function">#FFFFFF</color>
+
+    <!-- Ripple -->
+    <color name="ripple_light">#40FFFFFF</color>
+
+    <!-- System bars -->
+    <color name="colorPrimary">#1C1C1E</color>
+    <color name="colorPrimaryVariant">#1C1C1E</color>
+    <color name="colorOnPrimary">#FFFFFF</color>
+</resources>

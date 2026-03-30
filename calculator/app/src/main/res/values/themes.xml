@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.Calculator" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/colorPrimary</item>
+        <item name="colorPrimaryVariant">@color/colorPrimaryVariant</item>
+        <item name="colorOnPrimary">@color/colorOnPrimary</item>
+        <item name="android:windowBackground">@color/bg_dark</item>
+        <item name="android:statusBarColor">@color/bg_dark</item>
+        <item name="android:navigationBarColor">@color/bg_dark</item>
+    </style>
+
+    <!-- Number button: dark gray -->
+    <style name="CalcButtonNumberStyle" parent="Widget.MaterialComponents.Button">
+        <item name="android:textSize">28sp</item>
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="android:fontFamily">sans-serif-light</item>
+        <item name="backgroundTint">@color/btn_number</item>
+        <item name="android:layout_margin">4dp</item>
+        <item name="cornerRadius">50dp</item>
+        <item name="rippleColor">@color/ripple_light</item>
+        <item name="android:minHeight">0dp</item>
+        <item name="android:insetTop">0dp</item>
+        <item name="android:insetBottom">0dp</item>
+    </style>
+
+    <!-- Function button: medium gray (AC, +/-, %, ⌫) -->
+    <style name="CalcButtonFunctionStyle" parent="Widget.MaterialComponents.Button">
+        <item name="android:textSize">24sp</item>
+        <item name="android:textColor">@color/text_on_function</item>
+        <item name="backgroundTint">@color/btn_function</item>
+        <item name="android:layout_margin">4dp</item>
+        <item name="cornerRadius">50dp</item>
+        <item name="rippleColor">@color/ripple_light</item>
+        <item name="android:minHeight">0dp</item>
+        <item name="android:insetTop">0dp</item>
+        <item name="android:insetBottom">0dp</item>
+    </style>
+
+    <!-- Operator button: orange (+, -, ×, ÷) -->
+    <style name="CalcButtonOperatorStyle" parent="Widget.MaterialComponents.Button">
+        <item name="android:textSize">32sp</item>
+        <item name="android:textColor">@color/text_on_operator</item>
+        <item name="backgroundTint">@color/btn_operator</item>
+        <item name="android:layout_margin">4dp</item>
+        <item name="cornerRadius">50dp</item>
+        <item name="rippleColor">@color/ripple_light</item>
+        <item name="android:minHeight">0dp</item>
+        <item name="android:insetTop">0dp</item>
+        <item name="android:insetBottom">0dp</item>
+    </style>
+
+    <!-- Equals button: orange -->
+    <style name="CalcButtonEqualsStyle" parent="Widget.MaterialComponents.Button">
+        <item name="android:textSize">32sp</item>
+        <item name="android:textColor">@color/text_on_operator</item>
+        <item name="backgroundTint">@color/btn_equals</item>
+        <item name="android:layout_margin">4dp</item>
+        <item name="cornerRadius">50dp</item>
+        <item name="rippleColor">@color/ripple_light</item>
+        <item name="android:minHeight">0dp</item>
+        <item name="android:insetTop">0dp</item>
+        <item name="android:insetBottom">0dp</item>
+    </style>
+</resources>
